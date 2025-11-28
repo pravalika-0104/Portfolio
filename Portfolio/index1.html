@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Bandla Pravalika — Portfolio</title>
+  <meta name="description" content="Bandla Pravalika — Computer Science | Web Dev | Machine Learning" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo">PB</div>
+        <div>
+          <h1>Bandla Pravalika</h1>
+          <p>Computer Science Engineer • Web Developer • Machine Learning Enthusiast</p>
+        </div>
+      </div>
+
+      <div class="header-actions">
+        <a class="btn" href="resume.pdf" download>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden><path d="M12 3v12" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M8 11l4 4 4-4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M21 21H3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          Download Resume
+        </a>
+        <a class="btn secondary" href="#contact">Contact</a>
+      </div>
+    </header>
+
+    <main>
+      <div class="hero">
+        <div class="hero-card intro">
+          <h2>Hello — I'm <span class="highlight">Bandla Pravalika</span></h2>
+          <p>Computer Science student skilled in <strong>Web Development</strong> and <strong>Machine Learning</strong>. I build end-to-end web apps and predictive ML models and enjoy solving real-world problems with clean code and data.</p>
+
+          <div class="socials">
+            <a href="https://www.linkedin.com/in/pravalika-bandla-57a02425b/" target="_blank" rel="noopener">LinkedIn</a>
+            <a href="https://github.com/pravalika-0104" target="_blank" rel="noopener">GitHub</a>
+            <a href="mailto:bandlapravalika4@gmail.com">Email</a>
+          </div>
+
+          <div class="hero-stats">
+            <div class="stat">
+              <span class="proj-count">3+</span>
+              <strong>Projects</strong>
+            </div>
+            <div class="stat">
+              <span>7.95 CGPA</span>
+              <strong>Gokaraju Lailavathi Engineering College</strong>
+            </div>
+            <div class="stat">
+              <span>Internship</span>
+              <strong>Acmegrade</strong>
+            </div>
+          </div>
+
+          <div style="margin-top:18px">
+            <a class="btn" href="#projects">View Projects</a>
+            <a class="btn secondary" href="#skills">My Skills</a>
+          </div>
+        </div>
+
+        <aside class="profile">
+          <div class="photo" aria-hidden>PB</div>
+
+          <div class="contact-card">
+            <p><strong>Location</strong></p>
+            <p style="margin-top:6px;color:var(--muted)">Hyderabad, Telangana</p>
+
+            <div class="contact-list" style="margin-top:12px">
+              <a href="mailto:bandlapravalika4@gmail.com">bandlapravalika4@gmail.com</a>
+              <a href="tel:+917989980445">+91 7989980445</a>
+            </div>
+          </div>
+
+          <div class="card">
+            <p style="margin:0 0 8px 0"><strong>Quick Links</strong></p>
+            <div style="display:flex;gap:8px;flex-wrap:wrap">
+              <a class="chip" href="https://github.com/pravalika-0104" target="_blank">GitHub</a>
+              <a class="chip" href="https://www.linkedin.com/in/pravalika-bandla-57a02425b/" target="_blank">LinkedIn</a>
+              <button class="chip" id="copyEmailBtn">Copy Email</button>
+            </div>
+          </div>
+        </aside>
+      </div>
+
+      <section id="skills" class="hero-card">
+        <div class="section-title">
+          <h3>Skills</h3>
+          <p>Languages, frameworks and tools I use</p>
+        </div>
+
+        <div class="grid skills">
+          <div class="skill">Python</div>
+          <div class="skill">C</div>
+          <div class="skill">HTML & CSS</div>
+          <div class="skill">JavaScript</div>
+          <div class="skill">Bootstrap</div>
+          <div class="skill">Node.js</div>
+          <div class="skill">MySQL</div>
+          <div class="skill">Machine Learning</div>
+        </div>
+      </section>
+
+      <section id="projects" class="hero-card">
+        <div class="section-title">
+          <h3>Projects</h3>
+          <p>Selected work — click View to read more</p>
+        </div>
+
+        <div class="grid projects">
+          <article class="proj-card">
+            <h4>House Price Prediction (ML)</h4>
+            <div class="proj-meta">Python • Linear Regression • Random Forest • Data cleaning & Feature engineering</div>
+            <p style="color:var(--muted);margin-top:8px">Built a model to estimate house prices using regression algorithms. Performed preprocessing, feature engineering, and evaluated using R², MAE & RMSE.</p>
+            <div class="proj-actions">
+              <button class="btn" data-proj="house">View</button>
+              <a class="btn secondary" href="#" onclick="alert('Backend/Notebook link: add your repo link here');return false">Repo</a>
+            </div>
+          </article>
+
+          <article class="proj-card">
+            <h4>E-Commerce Web Application</h4>
+            <div class="proj-meta">HTML • CSS • JS • Node.js • MySQL</div>
+            <p style="color:var(--muted);margin-top:8px">Full-stack e-commerce with customer & vendor roles. Features: product catalog, cart, place & cancel orders, vendor product management, and order tracking.</p>
+            <div class="proj-actions">
+              <button class="btn" data-proj="ecom">View</button>
+              <a class="btn secondary" href="https://github.com/pravalika-0104/E-COMMERCE-WEB-APPLICATION.git" target="_blank">Repo</a>
+            </div>
+          </article>
+
+          <article class="proj-card">
+            <h4>Day Planner Website</h4>
+            <div class="proj-meta">HTML • CSS • JavaScript</div>
+            <p style="color:var(--muted);margin-top:8px">A day planner tool built with vanilla JS for scheduling tasks, saving to local/session storage and responsive UI.</p>
+            <div class="proj-actions">
+              <button class="btn" data-proj="planner">View</button>
+              <a class="btn secondary" href="https://github.com/pravalika-0104/Day-Planner.git" target="_blank">Repo</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="hero-card">
+        <div class="two-col">
+          <div class="card">
+            <div class="section-title">
+              <h3>Internship</h3>
+              <p>Acmegrade — Web Development Intern</p>
+            </div>
+            <ul style="color:var(--muted);margin-top:6px;line-height:1.6">
+              <li>Built responsive web apps with HTML, CSS, JS, and SQL.</li>
+              <li>Developed an E-commerce site (product listing, cart, order handling) using Node.js.</li>
+              <li>Improved front-end UX and integrated DB operations for dynamic data.</li>
+            </ul>
+          </div>
+
+          <div class="card">
+            <div class="section-title">
+              <h3>Education</h3>
+              <p>Gokaraju Lailavathi Engineering College — B.Tech CSE</p>
+            </div>
+            <p style="color:var(--muted);margin-top:6px"><strong>CGPA:</strong> 7.95 (current)</p>
+            <p style="color:var(--muted);margin-top:6px"><strong>Intermediate:</strong> Narayana Junior College — Marks: 942</p>
+            <p style="color:var(--muted);margin-top:6px"><strong>School:</strong> Vignana Vardhini High School — CGPA: 10</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="hero-card">
+        <div class="section-title">
+          <h3>Contact</h3>
+          <p>Send a message or reach me via email/phone</p>
+        </div>
+
+        <div class="two-col" style="align-items:start">
+          <div class="card">
+            <p style="margin:0 0 8px 0"><strong>Get in touch</strong></p>
+            <p style="color:var(--muted);margin-top:6px">bandlapravalika4@gmail.com</p>
+            <div style="margin-top:12px;color:var(--muted)">LinkedIn • GitHub</div>
+            <div style="margin-top:8px">
+              <a class="chip" href="https://www.linkedin.com/in/pravalika-bandla-57a02425b/" target="_blank">LinkedIn</a>
+              <a class="chip" href="https://github.com/pravalika-0104" target="_blank">GitHub</a>
+            </div>
+          </div>
+
+          <div class="card">
+            <form class="contact-form" onsubmit="handleContact(event)">
+              <input class="input" id="name" placeholder="Your name" required>
+              <input class="input" id="email" placeholder="Your email" type="email" required>
+              <textarea id="message" placeholder="Message..." required></textarea>
+              <div style="display:flex;gap:8px;align-items:center">
+                <button class="btn" type="submit">Send Message</button>
+                <button class="btn secondary" type="button" onclick="window.location='mailto:bandlapravalika4@gmail.com'">Email</button>
+              </div>
+              <p id="contactNotice" style="color:var(--muted);font-size:13px;margin:6px 0 0 0"></p>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <footer>
+        © <span id="year"></span> Bandla Pravalika — Designed for hiring • Built with HTML/CSS/JS
+      </footer>
+    </main>
+  </div>
+
+  <div id="modal" class="modal" role="dialog" aria-hidden="true">
+    <div class="modal-card" role="document">
+      <div>
+        <span class="modal-close" id="modalClose">✕</span>
+        <h3 id="modalTitle">Project Title</h3>
+        <p id="modalTech" style="color:var(--muted)"></p>
+        <div id="modalBody" style="margin-top:12px;color:var(--muted)"></div>
+        <div style="margin-top:16px">
+          <a id="modalRepo" class="btn secondary" href="#" target="_blank">Repo / Demo</a>
+          <a id="modalLive" class="btn" href="#" target="_blank">Live</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+<script src="script.js"></script>
+</body>
+</html>
